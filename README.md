@@ -38,11 +38,11 @@ Final year project, built with a team of four over a full academic year. I owned
 
 ## Working with
 
-**Backend** Node.js · Express · FastAPI · REST API design · JWT · rate limiting
-**Data** PostgreSQL · Prisma · migrations · transactions · indexing
-**Security** Argon2id · AES-256-GCM · HKDF · envelope encryption · TOTP · threat modelling
-**Frontend** React · Next.js · Vite · TypeScript
-**Delivery** Docker · GitHub Actions · pytest · Vitest · Playwright
+- **Backend** — Node.js · Express · FastAPI · REST API design · JWT · rate limiting
+- **Data** — PostgreSQL · Prisma · migrations · transactions · indexing
+- **Security** — Argon2id · AES-256-GCM · HKDF · envelope encryption · TOTP · threat modelling
+- **Frontend** — React · Next.js · Vite · TypeScript
+- **Delivery** — Docker · GitHub Actions · pytest · Vitest · Playwright
 
 ---
 
