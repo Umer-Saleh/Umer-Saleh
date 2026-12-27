@@ -2,7 +2,7 @@
 
 **Backend engineer.** Node.js, PostgreSQL, and the security work most projects skip.
 
-Based in Madinah, Saudi Arabia (GMT+3). I build server-side systems end to end — APIs, data models, authentication, tests, and the containers they ship in. Security is where I go deepest: I like systems whose guarantees still hold when you assume the attacker already has the database.
+Based in Karachi, Pakistan (GMT+5). I build server-side systems end to end — APIs, data models, authentication, tests, and the containers they ship in. Security is where I go deepest: I like systems whose guarantees still hold when you assume the attacker already has the database.
 
 ---
 
@@ -46,8 +46,5 @@ Final year project, built with a team of four over a full academic year. I owned
 
 ---
 
-## Elsewhere
 
-Open to backend and full-stack roles — remote (GMT+3, full overlap with EU/UK and US East Coast mornings) or on-site in Saudi Arabia. Family Iqama holder, eligible for sponsorship transfer; available as an independent contractor.
-
-Software Engineering, NED University Karachi · [LinkedIn](https://linkedin.com/in/umer-saleh-dev) · umersaleh990@gmail.com
+[LinkedIn](https://linkedin.com/in/umer-saleh-dev) · umersaleh990@gmail.com
